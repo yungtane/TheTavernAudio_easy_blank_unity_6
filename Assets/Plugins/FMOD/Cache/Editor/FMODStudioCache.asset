@@ -123,7 +123,7 @@ MonoBehaviour:
   Path: FMOD Studio/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639297380343300869
+  lastModified: 639327524474638885
   FileSizes:
   - Name: Desktop
     Value: 1254
@@ -226,7 +226,7 @@ MonoBehaviour:
   Path: FMOD Studio/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639297380343280470
+  lastModified: 639327524474628887
   FileSizes:
   - Name: Desktop
     Value: 8076800
@@ -317,7 +317,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -5219844747973183756}
   cacheVersion: 131861
-  cacheTime: 639297380343300869
+  cacheTime: 639327524474638885
   SerializableEventsDict:
   - key: event:/landing
     index: 0

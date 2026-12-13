@@ -1,5 +1,6 @@
 using UnityEngine;
 using FMODUnity;
+using FMOD.Studio;
 
 /// <summary>
 /// Zarządza odtwarzaniem dźwięków kroków, skoków i lądowania w zależności od powierzchni.
